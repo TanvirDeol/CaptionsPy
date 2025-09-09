@@ -1,0 +1,19 @@
+# Video Captioner Requirements
+# Core dependencies for video captioning functionality
+
+# Video processing
+moviepy==1.0.3
+opencv-python==4.10.0.82
+Pillow==9.5.0
+
+# Audio processing and transcription
+vosk==0.3.44
+scipy==1.10.1
+librosa==0.10.0.post2
+
+# Subtitle processing
+pysubs2==1.7.2
+srt==3.5.3
+
+# General utilities
+numpy==1.24.3
